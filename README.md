@@ -1,7 +1,7 @@
 <p align="center">
-  <img src="assets/foodapp-banner.png"
+  <img src="assets/foodapp-logo.png"
        alt="FoodApp SQL Analytics"
-       width="100%">
+       width="260">
 </p>
 
 <h1 align="center">FoodApp SQL Analytics</h1>
