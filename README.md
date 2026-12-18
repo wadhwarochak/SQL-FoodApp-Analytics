@@ -18,15 +18,6 @@
 
 ---
 
-## 📑 Table of Contents
-
-<p align="center">
-  ![MySQL](https://img.shields.io/badge/MySQL-8.0-4479A1?logo=mysql&logoColor=white)
-  ![Tables](https://img.shields.io/badge/Tables-10-orange)
-  ![Records](https://img.shields.io/badge/Records-8%2C909-brightgreen)
-  ![SQL](https://img.shields.io/badge/Project-SQL%20Analytics-purple)
-  ![Status](https://img.shields.io/badge/Status-In%20Progress-blue)
-</p>
 
 ---
 
@@ -473,7 +464,7 @@ All customer, restaurant, transaction and delivery records are synthetic and do 
 ---
 
 <p align="center">
-  **Built with SQL | MySQL 8.0 | FoodApp Analytics**
+  <strong>Built with SQL | MySQL 8.0 | FoodApp Analytics</strong>
 </p>
 
 <p align="center">
