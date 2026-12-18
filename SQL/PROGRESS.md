@@ -2,27 +2,28 @@
 
 Database: FoodApp
 Platform: MySQL 8.0
-Practice target: 250+ SQL questions
+Target: 250+ questions
 
 ## Completed Lessons
 
 | Lesson | Topic | Questions | Status |
 |---|---|---:|---|
 | 01 | SELECT, DISTINCT, ORDER BY, LIMIT | 5 | Completed |
-| 02 | WHERE filtering, AND, OR, BETWEEN, LIKE | 10 | Completed |
+| 02 | WHERE filtering | 10 | Completed |
 | 03 | IN and NOT IN | 10 | Completed |
-| 04 | BETWEEN | - | Not started |
+| 04 | BETWEEN | 10 | Completed |
+| 05 | LIKE and pattern matching | - | Not started |
 
 ## Overall Progress
 
-- Completed lessons: 3
-- Completed questions: 25
+- Completed lessons: 4
+- Completed questions: 35
 - Target: 250+
-- Current focus: SQL fundamentals
+- Progress: 14% of 250 questions
 
 ## Upcoming Topics
 
-1. BETWEEN
+1. LIKE and pattern matching
 2. String functions
 3. Date and time functions
 4. NULL handling
@@ -37,7 +38,7 @@ Practice target: 250+ SQL questions
 
 ## Learning Approach
 
-- Practice one question at a time.
-- Use the FoodApp database and realistic business scenarios.
-- Review query correctness before moving to the next question.
+- One question at a time.
+- Realistic FoodApp business scenarios.
+- Review each query before moving forward.
 - Save completed exercises in topic-wise SQL files.
