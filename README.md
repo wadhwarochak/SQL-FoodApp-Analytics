@@ -1,14 +1,24 @@
 # 🍔 FoodApp SQL Analytics
 
 <p align="center">
-  <img src="assets/foodapp-banner.png"
-       alt="FoodApp SQL Analytics"
-       width="100%">
+  <img src="assets/foodapp-banner.png" alt="FoodApp SQL Analytics" width="100%">
 </p>
 
 <p align="center">
-  **Chandigarh Food Delivery Analytics Database**
+  <strong>Chandigarh Food Delivery Analytics Database</strong>
 </p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/MySQL-8.0-4479A1?logo=mysql&logoColor=white" alt="MySQL 8.0">
+  <img src="https://img.shields.io/badge/Tables-10-orange" alt="10 Tables">
+  <img src="https://img.shields.io/badge/Records-8%2C909-brightgreen" alt="8,909 Records">
+  <img src="https://img.shields.io/badge/Project-SQL%20Analytics-purple" alt="SQL Analytics">
+  <img src="https://img.shields.io/badge/Status-In%20Progress-blue" alt="In Progress">
+</p>
+
+---
+
+## 📑 Table of Contents
 
 <p align="center">
   ![MySQL](https://img.shields.io/badge/MySQL-8.0-4479A1?logo=mysql&logoColor=white)
