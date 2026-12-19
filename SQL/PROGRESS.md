@@ -12,29 +12,28 @@ Target: 250+ questions
 | 02 | WHERE filtering | 10 | Completed |
 | 03 | IN and NOT IN | 10 | Completed |
 | 04 | BETWEEN | 10 | Completed |
-| 05 | LIKE and pattern matching | - | Not started |
+| 05 | LIKE and pattern matching | 10 | Completed |
 
 ## Overall Progress
 
-- Completed lessons: 4
-- Completed questions: 35
+- Completed lessons: 5
+- Completed questions: 45
 - Target: 250+
-- Progress: 14% of 250 questions
+- Progress: 18% of 250 questions
 
 ## Upcoming Topics
 
-1. LIKE and pattern matching
-2. String functions
-3. Date and time functions
-4. NULL handling
-5. CASE expressions
-6. Aggregate functions
-7. GROUP BY and HAVING
-8. Joins
-9. Subqueries
-10. CTEs
-11. Window functions
-12. Advanced SQL and data quality testing
+1. String functions
+2. Date and time functions
+3. NULL handling
+4. CASE expressions
+5. Aggregate functions
+6. GROUP BY and HAVING
+7. Joins
+8. Subqueries
+9. CTEs
+10. Window functions
+11. Advanced SQL and data quality testing
 
 ## Learning Approach
 
