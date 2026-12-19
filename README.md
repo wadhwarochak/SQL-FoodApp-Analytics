@@ -18,9 +18,6 @@
 
 ---
 
-
----
-
 ## 📑 Table of Contents
 
 1. [Project Overview](#-project-overview)
@@ -172,7 +169,7 @@ The database supports realistic business questions across multiple operational a
 ### 4. Revenue and Payment Analytics
 
 - Analyse payment methods.
-- Calculate transaction amounts.
+- Calculate successful transaction amounts.
 - Examine successful, pending and failed payments.
 - Evaluate promotional discounts.
 - Analyse payment transaction patterns.
@@ -195,7 +192,7 @@ The database supports realistic business questions across multiple operational a
 
 ## 💻 Sample SQL Analytics
 
-The following examples demonstrate the type of business questions that can be explored using the FoodApp database.
+The following examples demonstrate practical business questions that can be explored using the FoodApp database.
 
 ### 1. Analyse orders by status
 
@@ -237,19 +234,20 @@ WHERE average_rating BETWEEN 3.5 AND 4.5;
 
 **Business objective:** Identify restaurants within a selected customer-rating range.
 
-### 4. Analyse payments by payment method
+### 4. Analyse successful payments by payment method
 
 ```sql
 SELECT
     payment_method,
-    COUNT(*) AS total_transactions,
-    SUM(amount) AS total_amount
+    COUNT(*) AS successful_transactions,
+    SUM(amount) AS successful_amount
 FROM foodapp.payments
+WHERE payment_status = 'success'
 GROUP BY payment_method
-ORDER BY total_amount DESC;
+ORDER BY successful_amount DESC;
 ```
 
-**Business objective:** Understand payment method distribution and transaction amounts.
+**Business objective:** Understand successful transaction volumes and amounts across payment methods.
 
 ## 🧠 SQL Practice Roadmap
 
@@ -431,7 +429,7 @@ Key learning objectives:
 
 ## 📌 Project Status
 
-<kbd>Currently in Progress</kbd>
+**Currently in Progress**
 
 ### Completed
 
